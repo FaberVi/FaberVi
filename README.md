@@ -56,16 +56,12 @@
   <a href="https://github.com/nightly-labs/openbot/pulls?q=is%3Apr+author%3AFaberVi+is%3Aopen"><img src="assets/card-openbot.svg" alt="openbot — open pull requests" width="49%"></a>
 </p>
 
-<!-- Contribution snake: after publishing, run .github/workflows/snake.yml once,
-     then uncomment the block below.
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FaberVi/FaberVi/output/github-contribution-grid-snake-dark.svg">
     <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/FaberVi/FaberVi/output/github-contribution-grid-snake.svg">
   </picture>
 </p>
--->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:1E3A8A,1:7C3AED" alt="" width="100%">
