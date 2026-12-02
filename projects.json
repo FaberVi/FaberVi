@@ -1,0 +1,68 @@
+{
+  "author": "FaberVi",
+  "projects": [
+    {
+      "slug": "windows-mcp",
+      "repo": "CursorTouch/Windows-MCP",
+      "title": "Windows-MCP",
+      "subtitle": "MCP server for computer use on Windows",
+      "accent": "#22D3EE",
+      "icon": "monitor",
+      "subtitle_it": "Server MCP per l'uso del computer su Windows"
+    },
+    {
+      "slug": "second-brain",
+      "repo": "rahilp/second-brain-cloudflare",
+      "title": "second-brain-cloudflare",
+      "subtitle": "Self-hosted memory layer for AI tools",
+      "accent": "#A78BFA",
+      "icon": "cloud",
+      "subtitle_it": "Livello di memoria self-hosted per strumenti AI"
+    },
+    {
+      "slug": "openmausbot",
+      "repo": "milind-soni/OpenMausBot",
+      "title": "OpenMausBot",
+      "subtitle": "Open-source Grok Bot alternative",
+      "accent": "#60A5FA",
+      "icon": "bot",
+      "subtitle_it": "Alternativa open source a Grok Bot"
+    },
+    {
+      "slug": "sprite-maker",
+      "repo": "JohnKinyanjui/sprite-maker",
+      "title": "sprite-maker",
+      "subtitle": "Open-source AI sprite maker",
+      "accent": "#2DD4BF",
+      "icon": "grid",
+      "subtitle_it": "Generatore open source di sprite con AI"
+    },
+    {
+      "slug": "codync",
+      "repo": "leepokai/Codync",
+      "title": "Codync",
+      "subtitle": "Open-source Grok Bot alternative",
+      "accent": "#818CF8",
+      "icon": "chat",
+      "subtitle_it": "Alternativa open source a Grok Bot"
+    },
+    {
+      "slug": "unity-cursor",
+      "repo": "boxqkrtm/com.unity.ide.cursor",
+      "title": "com.unity.ide.cursor",
+      "subtitle": "Cursor as a Unity code editor",
+      "accent": "#C4B5FD",
+      "icon": "cube",
+      "subtitle_it": "Cursor come editor di codice per Unity"
+    },
+    {
+      "slug": "openbot",
+      "repo": "nightly-labs/openbot",
+      "title": "openbot",
+      "subtitle": "Local-first desktop workspace for AI teammates",
+      "accent": "#FBBF24",
+      "icon": "layers",
+      "subtitle_it": "Workspace locale per compagni di lavoro AI"
+    }
+  ]
+}
