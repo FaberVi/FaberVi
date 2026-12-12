@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="152" viewBox="0 0 440 152" role="img" aria-label="second-brain-cloudflare — 10 PRs merged">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="152" viewBox="0 0 440 152" role="img" aria-label="second-brain-cloudflare — 10 PRs merged, 1 PR open">
   <defs>
     <linearGradient id="bgsecondbrainen" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0B1220"/>
@@ -21,7 +21,10 @@
   <g transform="translate(26,22) scale(1.15)"><path d="M7 17h10a3.5 3.5 0 0 0 .2-7 4.2 4.2 0 0 0-8.1-1.2A3.4 3.4 0 0 0 7 17z" fill="none" stroke="#A78BFA" stroke-width="1.7" stroke-linejoin="round"/></g>
   <text x="62" y="44" font-family="ui-sans-serif, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">second-brain-cloudflare</text>
   <text x="24" y="86" font-family="ui-sans-serif, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" fill="#94A3B8">Self-hosted memory layer for AI tools</text>
-  <rect x="308.4" y="108" width="107.6" height="26" rx="13" fill="#1E1B4B"/>
-  <rect x="308.4" y="108" width="107.6" height="26" rx="13" fill="none" stroke="#A78BFA" stroke-width="1.2"/>
-  <text x="362.2" y="126" text-anchor="middle" font-family="ui-sans-serif, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#A78BFA">10 PRs merged</text>
+  <rect x="221.6" y="108" width="107.6" height="26" rx="13" fill="#1E1B4B"/>
+  <rect x="221.6" y="108" width="107.6" height="26" rx="13" fill="none" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="275.4" y="126" text-anchor="middle" font-family="ui-sans-serif, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#A78BFA">10 PRs merged</text>
+  <rect x="337.2" y="108" width="78.8" height="26" rx="13" fill="#2A1F05"/>
+  <rect x="337.2" y="108" width="78.8" height="26" rx="13" fill="none" stroke="#FBBF24" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="376.6" y="126" text-anchor="middle" font-family="ui-sans-serif, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FBBF24">1 PR open</text>
 </svg>
